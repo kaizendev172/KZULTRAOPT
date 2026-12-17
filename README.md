@@ -1,10 +1,10 @@
-KZULTRAOPT
+# KZULTRAOPT
 
 Advanced Minecraft Server Optimization Plugin
 
 KZULTRAOPT is a premium optimization plugin designed to improve server performance, reduce unnecessary lag, and provide intelligent lag machine detection.
 
-Features
+# Features
 
 - Ultra Chunk Optimization
 - Ultra World Optimization
@@ -17,7 +17,7 @@ Features
 - Configurable Settings
 - Lightweight Performance
 
-Requirements
+# Requirements
 
 - Minecraft: Paper 1.21.11
 - Java: 21
